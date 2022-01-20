@@ -53,16 +53,17 @@ export GPG_TTY=$(tty)
 Dry-run:
 
 ```bash
-mvn release:prepare -DdryRun=true -Darguments="-Dskip-sign-artifacts=false"
+./mvn release:prepare -DdryRun=true -Darguments="-Dskip-sign-artifacts=false -Psign"
 ```
+
 Let's do this:
 
 ```bash
-mvn clean release:prepare -Darguments="-Dskip-sign-artifacts=false"
+./mvnw clean release:prepare -Darguments="-Dskip-sign-artifacts=false -Psign"
 ```
 
 ```bash
-mvn release:perform
+./mvnw release:perform -Darguments="-Dskip-sign-artifacts=false -Psign"
 ```
 
 ## Rollback
