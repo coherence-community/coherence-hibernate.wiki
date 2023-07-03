@@ -50,6 +50,8 @@ This may help:
 export GPG_TTY=$(tty)
 ```
 
+If you need to create or renew your signing keys, please see: https://central.sonatype.org/publish/requirements/gpg/
+
 Dry-run:
 
 ```bash
